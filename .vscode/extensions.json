@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",           // Encuentra errores de sintaxis
+    "esbenp.prettier-vscode",           // Formatea el código para que quede bonito
+    "dsznajder.es7-react-js-snippets",  // Atajos para escribir componentes rápido (rafce)
+    "ms-azuretools.vscode-docker"       // Para gestionar los contenedores visualmente
+  ]
+}

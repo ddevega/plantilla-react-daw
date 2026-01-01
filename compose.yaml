@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    container_name: react-daw
+    ports:
+      - "5173:5173"
+    volumes:
+      # Sincroniza tu carpeta actual con /app en el contenedor
+      - .:/app
+      # Volumen anónimo para aislar los node_modules del contenedor
+      # Esto evita conflictos entre tu Windows y el Linux del contenedor
+      - /app/node_modules
+    environment:
+      # Vital para que Windows detecte los cambios en los archivos
+      - CHOKIDAR_USEPOLLING=true
